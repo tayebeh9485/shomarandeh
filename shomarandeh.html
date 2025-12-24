@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <title>شمارنده ساده</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        #number {
+            font-size: 50px;
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>شمارنده</h1>
+    <div id="number">0</div>
+    <button onclick="increase()">افزایش</button>
+
+    <script>
+        let count = 0;
+        function increase() {
+            count++;
+            document.getElementById('number').innerText = count;
+        }
+    </script>
+
+</body>
+
+</html>
